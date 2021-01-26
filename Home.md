@@ -1,6 +1,6 @@
 Welcome to the CS633PantryPal wiki!
 
-MVP Goals:
+[MVP Goals](/MVP)
 
 Product Requirements:
 
